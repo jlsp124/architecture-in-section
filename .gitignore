@@ -1,0 +1,24 @@
+# Local studies, independent reviews, tooling and source material
+/cook/
+/.taste-skill/
+/work/
+/refs/
+/cache/
+/node_modules/
+/dist/
+*.blend[0-9]*
+*.blend@
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+*.bak
+*.local
+.env
+.env.*
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
