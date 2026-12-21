@@ -1,0 +1,44 @@
+{
+  "name": "architecture-in-section",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A long read and interactive model of Tokyo Tower",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "playwright test",
+    "offline": "npm run build && node production/standalone.mjs",
+    "plates": "node production/plates.mjs",
+    "model": "gltfpack -i work/tower-full.glb -o public/model/tokyo.glb -cc -vp 16 -vn 10 -kn -km -ke -ce ext -r work/model.json",
+    "essay": "node production/manuscript.mjs",
+    "check": "node --test tests/*.test.mjs",
+    "film": "node production/flight.mjs",
+    "section": "node production/section.mjs",
+    "verify": "npm run check && npm run build && npm test",
+    "night": "node production/night.mjs",
+    "format": "prettier --write index.html src production/*.mjs tests *.mjs package.json",
+    "check:format": "prettier --check index.html src production/*.mjs tests *.mjs package.json",
+    "responsive": "node production/responsive.mjs",
+    "print:assets": "node production/print-assets.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource-variable/newsreader": "5.3.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "esbuild": "0.28.2",
+    "gltfpack": "1.3.0",
+    "meshoptimizer": "1.0.1",
+    "prettier": "3.10.3",
+    "sharp": "0.35.6",
+    "vite": "8.4.4"
+  }
+}

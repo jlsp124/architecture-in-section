@@ -1,0 +1,11 @@
+dist/
+release/
+node_modules/
+work/
+cook/
+.taste-skill/
+test-results/
+public/
+*.md
+*.blend
+package-lock.json
